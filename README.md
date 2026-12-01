@@ -1,5 +1,9 @@
 # Emberwild — a survival game
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/Depp121/best-survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/Depp121/best-survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
 A complete top-down survival game that runs in a desktop browser from static files,
 with no network requests. Made for the make.fun bounty "Make the best survival game".
 
@@ -60,3 +64,7 @@ screenshot is a real render of the game's own code.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=g9wafz6d&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
